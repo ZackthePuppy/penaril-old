@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="70.401" height="83.334" viewBox="0 0 70.401 83.334">
+  <defs>
+    <linearGradient id="linear-gradient" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#b8babc"/>
+      <stop offset="0.212" stop-color="#9ea0a2"/>
+      <stop offset="0.918" stop-color="#4c4d4f"/>
+    </linearGradient>
+    <radialGradient id="radial-gradient" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#d29b38"/>
+      <stop offset="0.182" stop-color="#fff3a0"/>
+      <stop offset="0.707" stop-color="#fbd66f"/>
+      <stop offset="0.849" stop-color="#d29b38"/>
+      <stop offset="1" stop-color="#86511a"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-2" cx="0.5" cy="0.5" r="0.5" xlink:href="#radial-gradient"/>
+  </defs>
+  <g id="ICON" transform="translate(-106.77 -72.484)">
+    <path id="Path_105" data-name="Path 105" d="M134.761,72.484c8.068,0,14.605,18.653,14.605,41.666s-6.538,41.668-14.605,41.668-14.615-18.655-14.615-41.668,6.549-41.666,14.615-41.666ZM133.7,74.7c7.055,0,12.766,17.662,12.766,39.446S140.752,153.6,133.7,153.6s-12.766-17.664-12.766-39.447S126.642,74.7,133.7,74.7Z" transform="translate(7.21)" fill-rule="evenodd" fill="url(#linear-gradient)"/>
+    <path id="Path_106" data-name="Path 106" d="M107.783,132.727c-4.608-6.621,6.95-22.652,25.833-35.81s37.928-18.458,42.544-11.837-6.95,22.652-25.831,35.81-37.928,18.458-42.545,11.837Zm2.438-.4c-4.04-5.784,7.178-20.575,25.057-33.031S170.9,81.434,174.942,87.218s-7.19,20.575-25.059,33.032-35.635,17.859-39.663,12.074Z" transform="translate(0 5.252)" fill-rule="evenodd" fill="url(#linear-gradient)"/>
+    <path id="Path_107" data-name="Path 107" d="M175.973,132.409c-4.565,6.59-23.518,1.384-42.328-11.652S103.3,91.826,107.864,85.236s23.52-1.384,42.328,11.641,30.347,28.942,25.78,35.532Zm-1.219-2.129c-3.986,5.764-21.659.445-39.467-11.888s-29-27.012-25.006-32.774,21.66-.434,39.467,11.9,29,27,25.006,32.763Z" transform="translate(0.052 5.333)" fill-rule="evenodd" fill="url(#linear-gradient)"/>
+    <path id="Path_108" data-name="Path 108" d="M136.275,125.184a3.827,3.827,0,1,0-3.821-3.832,3.844,3.844,0,0,0,3.821,3.832Z" transform="translate(13.845 24.282)" fill-rule="evenodd" fill="url(#radial-gradient)"/>
+    <path id="Path_109" data-name="Path 109" d="M112.188,98.547a3.827,3.827,0,1,0-3.821-3.832,3.836,3.836,0,0,0,3.821,3.832Z" transform="translate(0.861 9.923)" fill-rule="evenodd" fill="url(#radial-gradient-2)"/>
+    <path id="Path_110" data-name="Path 110" d="M144.624,88.366a3.827,3.827,0,1,0-3.821-3.832,3.835,3.835,0,0,0,3.821,3.832Z" transform="translate(18.345 4.435)" fill-rule="evenodd" fill="url(#radial-gradient-2)"/>
+    <path id="Path_111" data-name="Path 111" d="M131.8,107.866a6.151,6.151,0,1,0-6.156-6.156,6.163,6.163,0,0,0,6.156,6.156Z" transform="translate(10.173 12.441)" fill-rule="evenodd" fill="url(#radial-gradient)"/>
+  </g>
+</svg>

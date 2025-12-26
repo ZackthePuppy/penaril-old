@@ -1,0 +1,31 @@
+{
+  "name": "project",
+  "version": "0.1.0",
+  "description": "BrowserSync TailwindCss, live-reload dev server using Browsersync with PHP Yii server",
+  "main": "public/index.html",
+  "author": "Luka Comic",
+  "scripts": {
+    "build:css": "npx @tailwindcss/cli -i ./src/css/main.css -o ./public_html/css/main.css --minify",
+    "watch:css": "npx @tailwindcss/cli -i ./src/css/main.css -o ./public_html/css/main.css --watch",
+    "serve": "browser-sync start --proxy \"localhost:8080\" --files \"public_html/css/*.css\" \"views/**/*.php\" \"modules/store/views/**/*.php\" --open",
+    "web:server": "php yii serve 0.0.0.0 -p 8080 -t public_html",
+    "watch": "npm-run-all --parallel watch:css",
+    "web:prepare": "npm-run-all --parallel watch web:server serve",
+    "start": "npm run web:prepare",
+    "tunnel": "npx localtunnel -p 8080 -o --print-requests"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.7",
+    "autoprefixer": "^10.4.20",
+    "browser-sync": "^3.0.3",
+    "concurrently": "^9.1.2",
+    "cssnano": "^7.0.6",
+    "npm-run-all": "^4.1.5",
+    "postcss": "^8.5.3",
+    "postcss-cli": "^11.0.0",
+    "tailwindcss": "^4.0.7"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.0.9"
+  }
+}

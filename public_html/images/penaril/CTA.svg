@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296" height="53" viewBox="0 0 296 53">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#cf0000"/>
+      <stop offset="1" stop-color="#8d0000"/>
+    </linearGradient>
+  </defs>
+  <g id="CTA" transform="translate(-694 -834.923)">
+    <rect id="Rectangle_264" data-name="Rectangle 264" width="296" height="53" rx="26.5" transform="translate(694 834.923)" fill="url(#linear-gradient)"/>
+    <text id="Start_My_Journey" data-name="Start My Journey" transform="translate(841.999 868.922)" fill="#fff" font-size="21" font-family="Poppins-SemiBold, Poppins" font-weight="600"><tspan x="-90" y="0">Start My Journey</tspan></text>
+  </g>
+</svg>

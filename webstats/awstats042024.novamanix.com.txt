@@ -1,0 +1,293 @@
+AWSTATS DATA FILE 7.7 (build 20161204)
+# If you remove this file, all statistics for date 202404 will be lost/reset.
+# Last config file used to build this data file was /etc/awstats/awstats.novamanix.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 1996                
+POS_TIME 2681                
+POS_VISITOR 6506                
+POS_DAY 7346                
+POS_DOMAIN 3267                
+POS_LOGIN 3560                
+POS_ROBOT 3715                
+POS_WORMS 3977                
+POS_EMAILSENDER 4108                
+POS_EMAILRECEIVER 4251                
+POS_SESSION 7456                
+POS_SIDER 7624                
+POS_FILETYPES 4386                
+POS_DOWNLOADS 4636                
+POS_OS 4684                
+POS_BROWSER 4819                
+POS_SCREENSIZE 5074                
+POS_UNKNOWNREFERER 5148                
+POS_UNKNOWNREFERERBROWSER 5321                
+POS_ORIGIN 5403                
+POS_SEREFERRALS 5537                
+POS_PAGEREFS 5700                
+POS_SEARCHWORDS 5848                
+POS_KEYWORDS 6000                
+POS_MISC 2344                
+POS_ERRORS 6059                
+POS_CLUSTER 3416                
+POS_SIDER_404 6160                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20240501000032 377 114989 14419369868372
+FirstTime 20240429055940
+LastTime 20240430232234
+LastUpdate 20240501043448 377 278 96 0 2
+TotalVisits 23                  
+TotalUnique 19                  
+MonthHostsKnown 0                   
+MonthHostsUnknown 19                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+RealPlayerSupport 0 0 0
+FlashSupport 0 0 0
+AddToFavourites 0 10 0
+JavaEnabled 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+JavascriptDisabled 0 0 0
+DirectorSupport 0 0 0
+PDFSupport 0 0 0
+TotalMisc 0 0 0
+QuickTimeSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 1 1 2548 0 0 0
+1 0 0 0 0 0 0
+2 0 0 0 1 1 2548
+3 0 0 0 0 0 0
+4 1 1 2543 0 0 0
+5 2 2 5131 0 0 0
+6 1 1 2545 0 0 0
+7 0 0 0 0 0 0
+8 0 0 0 1 1 2545
+9 1 1 2549 0 2 1150
+10 0 0 0 0 0 0
+11 2 2 5092 0 4 2300
+12 0 0 0 0 0 0
+13 5 18 715581 1 4 4153
+14 17 125 21912452 6 14 65265
+15 10 72 7791928 6 11 80985
+16 2 7 149600 1 1 1813
+17 7 85 19565324 5 10 40262
+18 0 0 0 0 0 0
+19 1 1 2546 0 0 0
+20 1 1 2549 0 2 1809
+21 1 1 2544 0 0 0
+22 1 1 2546 1 3 3697
+23 1 1 2547 0 1 0
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 5
+unknown 21 129 21918408
+us 21 96 8420739
+ph 8 91 19818699
+cn 3 3 7635
+fr 1 1 2544
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 3
+Slackbot\-LinkExpanding 9 74973 20240429171551 0
+no_user_agent 3 7640 20240430225209 0
+facebookexternalhit/ 1 30 20240429141327 1
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 10
+html 20 51077 0 0
+svg 44 31063 0 0
+Unknown 22 142529 0 0
+css 8 116402 0 0
+woff2 2 86488 0 0
+png 96 10472276 0 0
+gif 5 1348641 0 0
+js 24 408287 0 0
+map 10 158889 0 0
+jpg 89 37352373 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 6
+win10 307 41
+macosx 1 1
+win7 1 1
+winxp 1 1
+ios_iphone 3 3
+Unknown 7 7
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 10
+chrome124.0.0.0 288 35
+chrome74.0.3729.169 1 1
+chrome66.0.3359.181 2 2
+chrome72.0.3832.88 1 1
+chrome118.0.0.0 1 1
+safari13.0.3 3 3
+chrome123.0.0.0 15 2
+chrome121.0.0.0 1 1
+chrome108.0.0.0 1 1
+mozilla 7 7
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 1
+Mozilla/5.0_(compatible;_CensysInspect/1.1;__https://about.censys.io/) 20240430232234
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 0
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 47 47
+From1 0 0
+From2 1 1
+From3 0 0
+From4 6 272
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 1
+www_google_com 1 1
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 2
+500 1 69640
+404 10 42744
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 3
+/robots.txt 1 -
+/ 2 -
+/cart.json 7 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 19
+2001:4454:397:2200:70b4:65:b2a7:7bc2 20 128 21915863 20240429155529
+38.107.176.178 9 84 8390060 20240430152546
+112.199.65.90 8 91 19818699 20240429170557
+52.27.71.37 2 2 5171 20240429133815
+221.229.106.25 1 1 2543 20240430043732
+123.60.68.42 1 1 2546 20240430191512
+212.47.253.17 1 1 2544 20240429211240
+43.159.128.68 1 1 2545 20240429165342
+64.23.130.119 1 1 2548 20240430003203
+42.83.147.34 1 1 2546 20240430053140
+199.45.155.22 1 1 2547 20240430133205
+206.168.34.190 1 1 2545 20240430113817
+167.94.146.62 1 1 2546 20240430220514
+2607:5300:60:7e27::1 1 1 2545 20240430063815
+43.130.39.101 1 1 2585 20240429055940
+199.45.154.72 1 1 2547 20240430111007
+167.94.138.63 1 1 2549 20240430093853
+199.45.154.21 1 1 2549 20240430204615
+199.45.154.22 1 1 2547 20240430232234
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 2
+20240429 36 245 42602325 10
+20240430 18 75 7565700 13
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 3
+0s-30s 20
+2mn-5mn 2
+5mn-15mn 1
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 11
+/ 20 51077 19 17
+/novamanix 6 32326 2 1
+/assets/74664aa5/js/bootstrap.js.map 5 66453 0 2
+/assets/74664aa5/css/bootstrap.css.map 5 92436 0 0
+/novamanix/questions 4 18797 0 0
+/novamanix/upsell 3 10245 2 1
+/novamanix/order2 3 33798 0 1
+/novamanix/premium 3 21192 0 0
+/fonts/porto-icons/porto.woff2 2 86488 0 1
+/novamanix/order 2 23544 0 0
+/novamanix/thankyou 1 2627 0 0
+END_SIDER

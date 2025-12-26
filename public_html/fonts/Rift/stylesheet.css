@@ -1,0 +1,252 @@
+@font-face {
+    font-family: 'Rift';
+    src: url('subset-Rift-Medium.eot');
+    src: url('subset-Rift-Medium.eot?#iefix') format('embedded-opentype'),
+        url('subset-Rift-Medium.woff2') format('woff2'),
+        url('subset-Rift-Medium.woff') format('woff'),
+        url('subset-Rift-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift Demi';
+    src: url('subset-Rift-Demi.eot');
+    src: url('subset-Rift-Demi.eot?#iefix') format('embedded-opentype'),
+        url('subset-Rift-Demi.woff2') format('woff2'),
+        url('subset-Rift-Demi.woff') format('woff'),
+        url('subset-Rift-Demi.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift Soft';
+    src: url('subset-RiftSoft-Italic.eot');
+    src: url('subset-RiftSoft-Italic.eot?#iefix') format('embedded-opentype'),
+        url('subset-RiftSoft-Italic.woff2') format('woff2'),
+        url('subset-RiftSoft-Italic.woff') format('woff'),
+        url('subset-RiftSoft-Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift Soft';
+    src: url('subset-RiftSoft-Bold.eot');
+    src: url('subset-RiftSoft-Bold.eot?#iefix') format('embedded-opentype'),
+        url('subset-RiftSoft-Bold.woff2') format('woff2'),
+        url('subset-RiftSoft-Bold.woff') format('woff'),
+        url('subset-RiftSoft-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift';
+    src: url('subset-Rift-MediumItalic.eot');
+    src: url('subset-Rift-MediumItalic.eot?#iefix') format('embedded-opentype'),
+        url('subset-Rift-MediumItalic.woff2') format('woff2'),
+        url('subset-Rift-MediumItalic.woff') format('woff'),
+        url('subset-Rift-MediumItalic.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift';
+    src: url('subset-Rift-Light.eot');
+    src: url('subset-Rift-Light.eot?#iefix') format('embedded-opentype'),
+        url('subset-Rift-Light.woff2') format('woff2'),
+        url('subset-Rift-Light.woff') format('woff'),
+        url('subset-Rift-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift Soft';
+    src: url('subset-RiftSoft-BoldItalic.eot');
+    src: url('subset-RiftSoft-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('subset-RiftSoft-BoldItalic.woff2') format('woff2'),
+        url('subset-RiftSoft-BoldItalic.woff') format('woff'),
+        url('subset-RiftSoft-BoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift Soft';
+    src: url('subset-RiftSoft-MediumItalic.eot');
+    src: url('subset-RiftSoft-MediumItalic.eot?#iefix') format('embedded-opentype'),
+        url('subset-RiftSoft-MediumItalic.woff2') format('woff2'),
+        url('subset-RiftSoft-MediumItalic.woff') format('woff'),
+        url('subset-RiftSoft-MediumItalic.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift';
+    src: url('subset-Rift-Bold.eot');
+    src: url('subset-Rift-Bold.eot?#iefix') format('embedded-opentype'),
+        url('subset-Rift-Bold.woff2') format('woff2'),
+        url('subset-Rift-Bold.woff') format('woff'),
+        url('subset-Rift-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift';
+    src: url('subset-Rift-BoldItalic.eot');
+    src: url('subset-Rift-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('subset-Rift-BoldItalic.woff2') format('woff2'),
+        url('subset-Rift-BoldItalic.woff') format('woff'),
+        url('subset-Rift-BoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift';
+    src: url('subset-Rift-Italic.eot');
+    src: url('subset-Rift-Italic.eot?#iefix') format('embedded-opentype'),
+        url('subset-Rift-Italic.woff2') format('woff2'),
+        url('subset-Rift-Italic.woff') format('woff'),
+        url('subset-Rift-Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift Soft Demi';
+    src: url('subset-RiftSoft-DemiItalic.eot');
+    src: url('subset-RiftSoft-DemiItalic.eot?#iefix') format('embedded-opentype'),
+        url('subset-RiftSoft-DemiItalic.woff2') format('woff2'),
+        url('subset-RiftSoft-DemiItalic.woff') format('woff'),
+        url('subset-RiftSoft-DemiItalic.ttf') format('truetype');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift Soft';
+    src: url('subset-RiftSoft-LightItalic.eot');
+    src: url('subset-RiftSoft-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('subset-RiftSoft-LightItalic.woff2') format('woff2'),
+        url('subset-RiftSoft-LightItalic.woff') format('woff'),
+        url('subset-RiftSoft-LightItalic.ttf') format('truetype');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift Demi';
+    src: url('subset-Rift-DemiItalic.eot');
+    src: url('subset-Rift-DemiItalic.eot?#iefix') format('embedded-opentype'),
+        url('subset-Rift-DemiItalic.woff2') format('woff2'),
+        url('subset-Rift-DemiItalic.woff') format('woff'),
+        url('subset-Rift-DemiItalic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift';
+    src: url('subset-Rift-LightItalic.eot');
+    src: url('subset-Rift-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('subset-Rift-LightItalic.woff2') format('woff2'),
+        url('subset-Rift-LightItalic.woff') format('woff'),
+        url('subset-Rift-LightItalic.ttf') format('truetype');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift';
+    src: url('subset-Rift-Regular.eot');
+    src: url('subset-Rift-Regular.eot?#iefix') format('embedded-opentype'),
+        url('subset-Rift-Regular.woff2') format('woff2'),
+        url('subset-Rift-Regular.woff') format('woff'),
+        url('subset-Rift-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift Soft Demi';
+    src: url('subset-RiftSoft-Demi.eot');
+    src: url('subset-RiftSoft-Demi.eot?#iefix') format('embedded-opentype'),
+        url('subset-RiftSoft-Demi.woff2') format('woff2'),
+        url('subset-RiftSoft-Demi.woff') format('woff'),
+        url('subset-RiftSoft-Demi.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift Soft';
+    src: url('subset-RiftSoft-Regular.eot');
+    src: url('subset-RiftSoft-Regular.eot?#iefix') format('embedded-opentype'),
+        url('subset-RiftSoft-Regular.woff2') format('woff2'),
+        url('subset-RiftSoft-Regular.woff') format('woff'),
+        url('subset-RiftSoft-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift Soft';
+    src: url('subset-RiftSoft-Medium.eot');
+    src: url('subset-RiftSoft-Medium.eot?#iefix') format('embedded-opentype'),
+        url('subset-RiftSoft-Medium.woff2') format('woff2'),
+        url('subset-RiftSoft-Medium.woff') format('woff'),
+        url('subset-RiftSoft-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift Soft';
+    src: url('subset-RiftSoft-Light.eot');
+    src: url('subset-RiftSoft-Light.eot?#iefix') format('embedded-opentype'),
+        url('subset-RiftSoft-Light.woff2') format('woff2'),
+        url('subset-RiftSoft-Light.woff') format('woff'),
+        url('subset-RiftSoft-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rift';
+    src: url('subset-Rift-Regular_1.eot');
+    src: url('subset-Rift-Regular_1.eot?#iefix') format('embedded-opentype'),
+        url('subset-Rift-Regular_1.woff2') format('woff2'),
+        url('subset-Rift-Regular_1.woff') format('woff'),
+        url('subset-Rift-Regular_1.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

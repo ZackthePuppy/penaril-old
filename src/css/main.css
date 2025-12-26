@@ -1,0 +1,405 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@font-face {
+    font-family: Steelfish Rg;
+    src: url("/fonts/Steelfish/dehinted-subset-SteelfishRg-Regular.ttf");
+}
+
+@font-face {
+    font-family: Rift;
+    src: url("/fonts/Rift/subset-Rift-Regular.ttf");
+}
+
+@font-face {
+    font-family: Segoe UI;
+    src: url("/fonts/SegoeUI/subset-SegoeUI.ttf");
+}
+
+@font-face {
+    font-family: Bebas Neue Pro;
+    src: url("/fonts/BebasNeuePro/BebasNeuePro-Regular.ttf");
+}
+@import "tailwindcss";
+
+@theme {
+    --font-roboto: "Roboto", sans-serif;
+    --font-oswald: "Oswald", sans-serif;
+    --font-rift: "Rift", sans-serif;
+    --font-segoe: "Segoe UI", sans-serif;
+    --font-poppins: "Poppins", sans-serif;
+    --font-verdana: "Verdana", sans-serif;
+    --font-steelfish: "Steelfish Rg", sans-serif;
+    --font-montserrat: "Montserrat", sans-serif;
+    --font-bebas: "Bebas Neue Pro", sans-serif;
+
+    --animate-zoom-out: zoom-out 3s ease-out;
+
+    @keyframes fade-in-scale {
+        0% {
+            transform: scale(1.3);
+        }
+        100% {
+            transform: scale(1);
+        }
+    }
+}
+
+input[name='product_id']{
+    display: none;
+}
+
+input[name='product_id'] + label .product_normal, input[name='product_id']:checked + label .product_selected{
+   display: block;
+}
+input[name='product_id']:checked + label .product_normal, input[name='product_id'] + label .product_selected{
+ display: none;
+}
+
+
+html {
+    overflow-y: scroll !important;
+}
+
+.container{
+    margin-left:auto;
+    margin-right:auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.hide-footer{
+    footer{
+        display:none;
+    }
+
+    .penaril-footer{
+        display:none;
+    }
+}
+
+.text-primary-2 {
+    color: #CAA649;
+}
+
+.arrow-shape-box{
+    background: linear-gradient(90deg, #AE8625 0%, #F7EF8A 30%, #D2AC47 67%, #EDC967 100%);
+    clip-path: polygon(0 0, 94% 0, 100% 50%, 94% 100%, 0 100%, 5% 50%);
+    max-width:920px;
+}
+
+.btn-cnt-gradient{
+    background: linear-gradient(85deg, #2BAB25 -0.95%, #3BD726 81.65%, #1EE943 101.79%);
+    font-family: "Manrope", sans-serif;
+}
+
+.btn-gradient{
+    background: linear-gradient(85deg, #2BAB25 -0.95%, #3BD726 81.65%, #1EE943 101.79%);
+}
+
+.upsell-btn{
+    background: rgb(128,236,136);
+    background: linear-gradient(180deg, rgba(128,236,136,1) 0%, rgba(0,197,4,1) 25%, rgba(31,208,29,1) 37%, rgba(32,206,37,1) 43%);
+}
+
+.loading-box{
+    animation: dot ease-in-out 1s infinite;
+}
+
+.loading-box1{
+    animation-delay: 0s;
+}
+
+.loading-box2{
+    animation-delay: 0.2s;
+}
+
+.loading-box3{
+    animation-delay: 0.4s;
+}
+
+#main-slider{
+    .splide__arrows{
+        .splide__arrow{
+            opacity:1;
+            width:53px;
+            height:53px;
+            background:#CDCDCD;
+        }
+
+        .splide__arrow--prev{
+            left:-42px;
+        }
+
+        .splide__arrow--next{
+            right:-28px;
+        }
+    }
+}
+
+
+.pulse-btn{
+    animation: pulse-btn 2.2s infinite ease-in-out;
+}
+
+.stock-levels{
+    ul{
+        list-style: none;
+        padding:0;
+        margin:0;
+        display: flex;
+        li{
+            position: relative;
+            display:block;
+            width: 12px;
+            height: 12px;
+            background: #D9D9D9;
+            margin-left:5px;
+            &.is-active{
+                margin-left:0;
+                background: #B01212;
+            }
+        }
+    }
+}
+
+
+@keyframes dot {
+    0% {
+        background-color: #E4BB5B;
+    }
+
+    50% {
+        background-color: #C89C36;
+    }
+
+    100% {
+        background-color: #A17919;
+    }
+}
+
+.marquee {
+    animation: marquee 15s linear infinite;
+}
+@media screen and (min-width: 800px) {
+    .marquee {
+        animation: marquee 20s linear infinite;
+    }
+}
+
+@media screen and (max-width: 800px){
+    #main-slider{
+        .splide__arrows{
+            .splide__arrow{
+                width:30px;
+                height:30px;
+            }
+
+            .splide__arrow--prev{
+                left:-12px;
+            }
+
+            .splide__arrow--next{
+                right:-8px;
+            }
+        }
+    }
+}
+@keyframes marquee {
+    100% {
+        transform: translateX(-50%);
+    }
+
+}
+
+@keyframes pulse-btn {
+    0%,100%   { transform: scale(1)}
+    50%  { transform: scale(1.1) }
+}
+
+.wysiwyg-content > blockquote,
+.wysiwyg-content > dl,
+.wysiwyg-content > dd,
+.wysiwyg-content > h1,
+.wysiwyg-content > h2,
+.wysiwyg-content > h3,
+.wysiwyg-content > h4,
+.wysiwyg-content > h5,
+.wysiwyg-content > h6,
+.wysiwyg-content > hr,
+.wysiwyg-content > figure,
+.wysiwyg-content > p,
+.wysiwyg-content > pre {
+    margin: revert;
+}
+
+.wysiwyg-content > ol,
+.wysiwyg-content > ul {
+    list-style: revert;
+    margin: revert;
+    padding: revert;
+}
+
+.wysiwyg-content > table {
+    border-collapse: revert;
+}
+
+.wysiwyg-content > h1,
+.wysiwyg-content > h2,
+.wysiwyg-content > h3,
+.wysiwyg-content > h4,
+.wysiwyg-content > h5,
+.wysiwyg-content > h6 {
+    font-size: revert;
+    font-weight: revert;
+}
+
+.menu, .menu > li,
+.menu > li p,
+.menu > li img,
+.menu > li > div{
+    cursor: default;
+}
+
+.menu > li:hover,
+.menu > li p:hover,
+.menu > li img:hover,
+.menu > li > div:not(:last-child):hover{
+    cursor: default;
+    background-color: transparent;
+}
+
+.menu > li > h1:hover{
+    background: none;
+    cursor: default;
+}
+
+.menu > li > div:last-child:hover{
+    background-color: transparent;
+}
+
+.menu li > *:not(ul, .menu-title, details, .btn):active,.menu li > *:not(ul, .menu-title, details, .btn):focus {
+    background: inherit;
+    color: inherit;
+}
+
+.main-parent {
+    color: #767f84;
+    padding-bottom: 15px;
+    text-align: justify;
+    padding: 10px;
+}
+
+.main-parent h1 {
+    color: #313131;
+    font-size: 1.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-bottom: 1px solid #d51920;
+    width: fit-content;
+    margin: 20px 0px;
+}
+
+.main-parent h2 {
+    color: #313131;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-bottom: 1px solid #d51920;
+    width: fit-content;
+    margin: 20px 0px;
+}
+
+.main-parent h3 {
+    color: #313131;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    margin: 15px 0px;
+}
+
+.main-parent h4 {
+    color: #313131;
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    margin: 15px 0px;
+}
+
+.main-parent h5 {
+    color: #313131;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    margin: 15px 0px;
+}
+
+.main-parent > ul {
+    display: block;
+    list-style-type: disc;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    padding-inline-start: 40px;
+    margin: 10px 0px;
+}
+
+.main-parent > ol {
+    display: block;
+    list-style-type: decimal;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    padding-inline-start: 40px;
+    margin: 10px 0px;
+}
+
+.main-parent > p {
+    line-height: 1.5;
+    padding-bottom: 5px;
+}
+
+.tooltip:before {
+    max-width: 80%;
+    font-size: 1rem;
+}
+
+.mySwiper {
+    height: 20%;
+    box-sizing: border-box;
+    padding: 10px 0;
+}
+
+.mySwiper .swiper-slide {
+    width: 25%;
+    height: 100%;
+    opacity: 0.4;
+
+    overflow: hidden;
+}
+
+.mySwiper .swiper-slide-thumb-active {
+    opacity: 1;
+    border: 1px solid black;
+}
+
+progress::-webkit-progress-value { background: blue; }
+.progress.progress-gradient::-moz-progress-bar, .progress.progress-gradient::-webkit-progress-value, .progress.progress-gradient:indeterminate{
+
+    background: #d29b38;
+    background-image:  linear-gradient(to right, #6c501d, #d29b38)!important;
+}
+
+/* progress-gradient class for Firefox */
+.progress-gradient::-moz-progress-bar {
+    background-image:  linear-gradient(to right, #6c501d, #d29b38)!important;
+}
+
+/* progress-gradient class for Chrome, Safari, etc. */
+.progress-gradient::-webkit-progress-value {
+    background-image:  linear-gradient(to right, #6c501d, #d29b38)!important;
+}
